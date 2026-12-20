@@ -1,5 +1,5 @@
 # ✨ ProfileCraft
-### Your Identity. Your Story. Your Digital Card.
+ Your Identity. Your Story. Your Digital Card.
 
 ProfileCraft is a creative digital profile card generator that transforms simple personal details into beautifully designed profile cards. Add your name, bio, and profile picture to create and showcase your digital identity effortlessly.
 
